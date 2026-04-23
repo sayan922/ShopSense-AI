@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="panel">
+    <div class="stats">
+        <div><strong>{{ stats.products }}</strong><span>Products</span></div>
+        <div><strong>{{ stats.customers }}</strong><span>Customers</span></div>
+        <div><strong>{{ stats.events }}</strong><span>Events</span></div>
+    </div>
+
+    {% if error %}
+    <div class="alert">{{ error }}</div>
+    {% endif %}
+
+    <form class="form" method="post" action="/recommend">
+        <label for="customer_id">Select Customer</label>
+        <select id="customer_id" name="customer_id" required>
+            <option value="">Choose a customer</option>
+            {% for customer in customers %}
+            <option value="{{ customer }}">{{ customer }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="limit">Number of recommendations</label>
+        <input id="limit" name="limit" type="number" min="1" max="10" value="5">
+
+        <button type="submit">Generate Recommendations</button>
+    </form>
+</section>
+{% endblock %}

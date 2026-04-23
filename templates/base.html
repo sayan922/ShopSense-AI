@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ShopSense AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="shell">
+        <header class="hero">
+            <p class="eyebrow">Mini Project 2</p>
+            <h1>AI-Powered Product Recommendation Engine</h1>
+            <p class="lead">Suggest relevant products using customer browsing and purchase behavior.</p>
+        </header>
+        <main>
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+</body>
+</html>

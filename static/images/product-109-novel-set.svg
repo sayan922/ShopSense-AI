@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Novel Set">
+  <rect width="800" height="500" rx="40" fill="#101b33"/>
+  <circle cx="160" cy="120" r="120" fill="#70e1c8" opacity="0.16"/>
+  <rect x="240" y="145" width="95" height="240" rx="12" fill="#4f8cff"/>
+  <rect x="350" y="130" width="95" height="255" rx="12" fill="#d8e6ff"/>
+  <rect x="460" y="155" width="95" height="230" rx="12" fill="#70e1c8"/>
+  <path d="M257 190h60M367 185h60M477 205h60" stroke="#101b33" stroke-width="10" stroke-linecap="round"/>
+  <text x="400" y="470" text-anchor="middle" fill="#97a9c7" font-family="Arial, sans-serif" font-size="26">Novel Set</text>
+</svg>

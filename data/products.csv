@@ -1,0 +1,16 @@
+product_id,name,category,brand,description,price,image_file
+101,SmartWatch Pro,Electronics,Pulse,"Water-resistant smartwatch with fitness tracking and notifications",199.99,https://upload.wikimedia.org/wikipedia/commons/f/fa/Smart_Watch.jpg
+102,Wireless Earbuds,Electronics,SoundWave,"Noise-isolating earbuds with long battery life",79.99,https://upload.wikimedia.org/wikipedia/commons/b/be/Latitude_Wireless_Earbuds.jpg
+103,Running Shoes,Sports,StrideX,"Lightweight running shoes for daily training and comfort",89.99,https://upload.wikimedia.org/wikipedia/commons/a/a7/Running_shoes.jpg
+104,Coffee Maker,Home,HomeBrew,"Programmable coffee maker for fresh morning brew",59.99,https://upload.wikimedia.org/wikipedia/commons/b/b9/Coffee_Maker.jpg
+105,Gaming Mouse,Electronics,ClickCore,"Ergonomic mouse with adjustable DPI for gaming and work",49.99,https://upload.wikimedia.org/wikipedia/commons/f/f9/Gamers_Mouse.jpg
+106,Yoga Mat,Fitness,FlexFit,"Non-slip mat for yoga, stretching, and floor workouts",29.99,https://upload.wikimedia.org/wikipedia/commons/6/6d/Yoga_mat.jpg
+107,Leather Wallet,Fashion,UrbanEdge,"Compact leather wallet with multiple card slots",39.99,https://upload.wikimedia.org/wikipedia/commons/1/15/Aarong_leather_wallet.jpg
+108,Office Chair,Furniture,ErgoPlus,"Comfortable chair with lumbar support for long work sessions",149.99,https://upload.wikimedia.org/wikipedia/commons/2/2c/Office_Chair.jpg
+109,Novel Set,Books,PageTurner,"Bestselling fiction bundle for leisure reading",24.99,https://upload.wikimedia.org/wikipedia/commons/1/10/A_Stack_of_Books.png
+110,Blender,Home,KitchenPro,"High-speed blender for smoothies and quick meal prep",69.99,https://upload.wikimedia.org/wikipedia/commons/7/75/Kitchen_blender.svg
+111,T-shirt Pack,Fashion,Everyday,"Soft cotton t-shirt multipack for casual wear",34.99,https://upload.wikimedia.org/wikipedia/commons/5/58/Tshirt.jpg
+112,Desk Lamp,Home,GlowLite,"Modern LED desk lamp with adjustable brightness",27.99,https://upload.wikimedia.org/wikipedia/commons/d/d9/A_3M_Desk_Lamp.jpg
+113,Backpack,Travel,PackRoute,"Durable backpack with laptop compartment and travel pockets",54.99,https://upload.wikimedia.org/wikipedia/commons/a/a5/Backpack_%2826645453056%29.jpg
+114,Tablet,Electronics,ScreenHub,"Portable tablet for entertainment, reading, and productivity",249.99,https://upload.wikimedia.org/wikipedia/commons/7/78/Tablet_computer.jpg
+115,Resistance Bands,Fitness,FlexFit,"Set of resistance bands for strength and mobility training",19.99,https://upload.wikimedia.org/wikipedia/commons/8/86/Resistance_Band.jpg

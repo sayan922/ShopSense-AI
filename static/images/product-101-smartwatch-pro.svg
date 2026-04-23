@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="SmartWatch Pro">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#4f8cff"/>
+      <stop offset="100%" stop-color="#70e1c8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="40" fill="#101b33"/>
+  <circle cx="620" cy="120" r="150" fill="url(#g)" opacity="0.28"/>
+  <rect x="265" y="115" width="270" height="270" rx="60" fill="#182745" stroke="#6b88b8" stroke-width="8"/>
+  <rect x="332" y="50" width="136" height="90" rx="25" fill="#0b1224" stroke="#6b88b8" stroke-width="8"/>
+  <rect x="332" y="360" width="136" height="90" rx="25" fill="#0b1224" stroke="#6b88b8" stroke-width="8"/>
+  <text x="400" y="250" text-anchor="middle" fill="#e5eefc" font-family="Arial, sans-serif" font-size="72" font-weight="700">SP</text>
+  <text x="400" y="320" text-anchor="middle" fill="#97a9c7" font-family="Arial, sans-serif" font-size="26">SmartWatch Pro</text>
+</svg>

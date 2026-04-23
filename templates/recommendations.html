@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="panel">
+    <div class="section-header">
+        <h2>Recommendations for {{ customer_id }}</h2>
+        <a href="/">Back</a>
+    </div>
+
+    <div class="two-col">
+        <div>
+            <h3>Recent Activity</h3>
+            <ul class="list">
+                {% for item in history %}
+                <li>
+                    {% if item.image_file %}
+                    <img class="thumb" src="{{ item.image_file if item.image_file.startswith('http') else url_for('static', filename=item.image_file) }}" alt="{{ item.name }}">
+                    {% endif %}
+                    <div class="list-body">
+                    <span class="tag">{{ item.event_type }}</span>
+                    {{ item.name }} <span class="muted">({{ item.category }} - {{ item.brand }})</span>
+                    </div>
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div>
+            <h3>Recommended Products</h3>
+            <div class="cards">
+                {% for item in recommendations %}
+                <article class="card">
+                    {% if item.image_file %}
+                    <img class="card-image" src="{{ item.image_file if item.image_file.startswith('http') else url_for('static', filename=item.image_file) }}" alt="{{ item.name }}">
+                    {% endif %}
+                    <div class="card-top">
+                        <span class="tag">Score {{ item.score }}</span>
+                        <strong>${{ "%.2f"|format(item.price) }}</strong>
+                    </div>
+                    <h4>{{ item.name }}</h4>
+                    <p>{{ item.category }} - {{ item.brand }}</p>
+                </article>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

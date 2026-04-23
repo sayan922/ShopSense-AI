@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Backpack">
+  <rect width="800" height="500" rx="40" fill="#101b33"/>
+  <circle cx="610" cy="115" r="140" fill="#70e1c8" opacity="0.16"/>
+  <rect x="300" y="135" width="200" height="250" rx="48" fill="#d8e6ff"/>
+  <path d="M335 155c0-55 30-85 65-85s65 30 65 85" fill="none" stroke="#4f8cff" stroke-width="18" stroke-linecap="round"/>
+  <rect x="335" y="225" width="130" height="70" rx="18" fill="#101b33"/>
+  <text x="400" y="470" text-anchor="middle" fill="#97a9c7" font-family="Arial, sans-serif" font-size="26">Backpack</text>
+</svg>

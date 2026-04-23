@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Gaming Mouse">
+  <rect width="800" height="500" rx="40" fill="#101b33"/>
+  <circle cx="610" cy="115" r="140" fill="#70e1c8" opacity="0.16"/>
+  <path d="M295 155c0-60 45-105 105-105s105 45 105 105v180c0 60-45 110-105 110s-105-50-105-110z" fill="#d8e6ff"/>
+  <rect x="378" y="95" width="44" height="120" rx="18" fill="#101b33"/>
+  <circle cx="400" cy="243" r="16" fill="#4f8cff"/>
+  <path d="M470 210c60 25 85 65 85 120" fill="none" stroke="#4f8cff" stroke-width="14" stroke-linecap="round"/>
+  <text x="400" y="470" text-anchor="middle" fill="#97a9c7" font-family="Arial, sans-serif" font-size="26">Gaming Mouse</text>
+</svg>
